@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 132" preserveAspectRatio="none">
+<defs><radialGradient id="paper"><stop stop-color="#fffcf3"/><stop offset=".85" stop-color="#ffefcd"/><stop offset="1" stop-color="#d1a453"/></radialGradient>
+<path id="shape" d="M45 7Q50 16 60 16Q70 16 73 25Q83 28 83 40Q89 45 85 56V74Q86 83 79 87Q76 96 65 99Q56 108 45 111Q34 108 25 99Q14 96 11 87Q4 83 5 74V56Q1 45 7 40Q7 28 17 25Q20 16 30 16Q40 16 45 7Z"/></defs>
+<use href="#shape" fill="url(#paper)" stroke="#c19a49" stroke-width="6"/><use href="#shape" fill="none" stroke="#233451" stroke-width="3"/>
+<path d="M45 0l5 8-5 7-5-7zM45 104l5 9-5 9-5-9zM13 88v17m64-17v17M45 119v10" fill="#e3ae4c" stroke="#b97a30"/>
+<g fill="#b67d34"><circle cx="13" cy="106" r="3"/><circle cx="77" cy="106" r="3"/><circle cx="45" cy="129" r="3"/></g>
+</svg>

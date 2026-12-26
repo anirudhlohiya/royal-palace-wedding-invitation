@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anushka & Shivam · 14 February 2027</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;text-align:center;color:#704638;background:#f5e8db;font:18px 'Cormorant Garamond',serif}
+main{width:100%;overflow:hidden;background:#fbf6ed;container-type:inline-size}
+h1,h2,h3,p{margin:0;font-weight:normal}h1,h2{font:30px Marcellus,serif}h1{font-size:12.3cqw;line-height:1.08;margin:22px 0}h1 i{display:block;font:bold italic 7cqw 'Cormorant Garamond';color:#c35f76}
+button,a,input,textarea{font:inherit;color:inherit}button,a{cursor:pointer;background:none;border:0;text-decoration:none;touch-action:manipulation}
+small,.pill,label,footer address{font:500 10px 'DM Sans',sans-serif;letter-spacing:2px;text-transform:uppercase}
+.pill{display:inline-block;background:#fffaf38c;border:1px solid #bb944657;border-radius:40px;padding:15px 28px;color:#876026;transition:.3s}.pill:active{transform:scale(.94)}.dark,.pill:hover{background:#704638;color:white}
+header,.card,.event,footer{position:relative;isolation:isolate}
+header{height:100svh;min-height:164cqw;max-height:235cqw;background:linear-gradient(transparent 80%,#fbf6ed),url(0.webp) center/100% 100%;padding-top:clamp(75px,12svh,155px)}
+header article{animation:appear 1.5s both}header small{display:block;margin-top:14px}header b{display:block;font:600 13px 'DM Sans';letter-spacing:2px;color:#936924;margin-bottom:34px}header b:before{content:'';display:block;margin:0 auto 20px;width:40%;height:1px;background:linear-gradient(90deg,transparent,#b48034,transparent)}
+.arrow{position:absolute;bottom:3%;left:45%;width:10%;font-size:30px;animation:bob 2s infinite alternate}
+.card{height:215cqw;display:grid;place-items:center;padding:30cqw 14% 0;font-size:4.5cqw}
+.card:before{content:'';position:absolute;inset:0;z-index:-1;background:url(1.webp) center/100% 100%;mask-image:linear-gradient(transparent,#0003 3%,#000c 9%,black 15%,black 90%,transparent)}
+header:after{content:'';position:absolute;inset:70% 0 0;background:linear-gradient(transparent,#fbf6ed38 32%,#fbf6eddb 79%,#fbf6ed);pointer-events:none;z-index:-1}
+.card h2{font:italic 600 9cqw/1.05 'Cormorant Garamond'}.card h2 i{display:block;font-size:6cqw;color:#b68c42}.card p{margin:3cqw auto}.pink{color:#bc6275}.lotus{color:#d89b76;font-size:7cqw}
+.map{font-size:9px;padding:9px 16px;letter-spacing:1px}
+section{padding:90px 0;background:radial-gradient(ellipse,#f1dfbf59,transparent 70%)}section>p,figcaption{font-style:italic;margin:14px 0;color:#866341}
+.rule{color:#bb8b40;margin:23px auto 45px;font-size:23px}.rule:before,.rule:after{content:'';display:inline-block;vertical-align:middle;width:60px;height:1px;background:linear-gradient(90deg,transparent,#be984b)}.rule:after{transform:rotate(180deg)}
+.event{width:80%;height:127cqw;margin:auto;background:url(2.webp) center/100% 100%;padding-top:33cqw;box-shadow:0 14px 40px #7046381c;transform-origin:left;line-height:1.5;font-size:4.6cqw}
+h3{font:600 13cqw Tangerine}.event .pill{margin-top:5cqw}.event p{margin:3cqw}.event.show{animation:open 1.25s both}
+figure{position:relative;margin:auto;width:77%}.frame{border:5px double #d9b675;background:#fff9eb;border-radius:12%;padding:10px;box-shadow:0 18px 45px #9f693326;width:100%;position:relative}.frame:before,.frame:after{content:'❧  ✥  ❧';position:absolute;left:25%;width:50%;color:#bd8b46;font-size:24px;top:-21px;text-shadow:0 0 4px ivory}.frame:after{top:auto;bottom:-21px;transform:rotate(180deg)}
+img{width:100%;display:block;object-fit:cover;border-radius:10%}#photo{aspect-ratio:3/4}figcaption{margin-top:36px}
+.round{border-radius:50%;width:42px;height:42px;background:#fffaf0ed;color:#ad813e;border:1px solid #d4b78077;font:26px Georgia;box-shadow:0 3px 15px #8a562317}
+[data-step]{position:absolute;left:-8%;top:42%;z-index:2}[data-step="1"]{left:auto;right:-8%}
+#thumbs button{width:18%;opacity:.55;padding:4px}#thumbs [aria-current=true]{opacity:1}#thumbs img{border:2px solid #d3a962;aspect-ratio:3/4}
+#dots{color:#ba913f;letter-spacing:6px;margin-bottom:14px}
+dialog{padding:0;border:none;width:min(88vw,600px);overflow:visible;background:none;color:white}dialog::backdrop{background:#492a20bc;backdrop-filter:blur(12px)}dialog img{max-height:75svh;object-fit:contain;border-radius:12px}dialog [data-step]{left:1%}dialog [data-step="1"]{right:1%}#close{position:absolute;right:0;top:-50px}
+form{width:89%;margin:auto;background:#fffdf6ac;border:1px solid #e9daba;box-shadow:0 16px 40px #6c432111;border-radius:25px;padding:6cqw;text-align:left;font:15px 'DM Sans'}
+label{display:block;color:#91682e;margin:10px 0 18px}input,textarea{width:100%;margin-top:9px;border:1px solid #e4d5be;border-radius:15px;padding:14px;background:#fbf8ee;font:15px 'DM Sans'}textarea{height:102px}form .pill{width:100%}.choices{display:flex;gap:5px}.choices button{padding:13px 2px;letter-spacing:1px;font-size:9px;margin:10px 0}output{display:block;text-align:center;margin:14px auto;font:italic 17px 'Cormorant Garamond'}
+footer{padding:95px 0 130px;background:linear-gradient(#fbf6ed,#f6c6d1de 25%,#ffdfd6ed 78%,#e3b7c894),url(0.webp) center/cover}
+footer h2{font:500 34px/1.05 'Cormorant Garamond'}footer strong{display:block;color:#ad7827;font-size:15cqw}footer p{margin:34px 0;font-style:italic;font-size:8cqw}
+#clock{display:flex;justify-content:center;margin:90px 0 65px;gap:2%;border-top:3px dotted #b18b43;padding-top:37px}
+#clock div{width:20%;padding:22px 0;background:#fff3d9;border-radius:50% 50% 43% 43%;border:4px double #95703c;box-shadow:0 0 0 2px #48525e,0 7px 15px #77432022;color:#c25e77;font:6cqw 'DM Sans';position:relative}
+#clock div:before,#clock div:after{content:'♦';position:absolute;left:50%;transform:translateX(-50%);color:#ac742b;top:-40px;border-left:1px solid gold;height:38px;font-size:15px}#clock div:after{top:100%;height:24px;line-height:45px}#clock small{display:block;font-size:8px;letter-spacing:1px}
+footer address{line-height:2;margin:30px;font-size:9px}#music{position:fixed;bottom:20px;right:max(18px,calc(50% - 240px));z-index:5;font-size:21px}#music[aria-pressed=true]{color:white;background:#a57939}
+.particle{position:absolute;z-index:-1;pointer-events:none;bottom:-10%;background:radial-gradient(#ffdf78,#dc942e);border-radius:44%;opacity:0;animation:rise 14s linear infinite;filter:blur(1px)}
+.petal{background:#dc6289;border-radius:85% 0;animation:fall 11s linear infinite}
+header,footer{overflow:hidden}.wait{opacity:0;transform:translateY(23px);filter:blur(4px)}.show{transition:opacity .85s,transform 1.05s cubic-bezier(.2,.7,.2,1),filter .8s;opacity:1;transform:none;filter:none}
+.card article>i{display:block}
+.wait:focus-within{opacity:1;transform:none;filter:none}
+.card .show,section>.show,footer>.show{transition-delay:var(--delay,0s)}
+.card h2,section>p,footer address{--delay:.12s}
+.card .map,section>.rule,footer #wish{--delay:.2s}
+@media(prefers-reduced-motion:no-preference){
+ header article>*{animation:appear 1.1s both}
+ header article small{animation-delay:.18s}header article h1{animation-delay:.38s}header article b{animation-delay:.64s}header article a{animation-delay:.84s}
+ #intro:not(.leaving)~main header article>*{animation:none}
+}
+@keyframes rise{15%,80%{opacity:.46}100%{bottom:110%;transform:translateX(40px)}}
+@keyframes fall{0%{bottom:105%}15%,80%{opacity:.6}100%{transform:translateX(-70px) rotate(420deg)}}
+@keyframes appear{from{opacity:0;transform:translateY(22px)}}
+@keyframes open{from{opacity:0;transform:perspective(800px) rotateY(-70deg)}}
+@keyframes bob{to{transform:translateY(7px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.wait{opacity:1;transform:none}}
+[hidden]{display:none!important}
+dialog [data-step="1"]{left:auto}
+body:has(dialog[open]){overflow:hidden}
+header{padding-top:clamp(70px,14svh,30cqw)}
+header .pill{min-width:49%}
+.card article{transform:translateY(5cqw)}
+.event .map{background:#be9149}
+.event{border-radius:8%}
+#clock{position:relative;border:none;margin-top:65px}
+#clock svg{position:absolute;top:-30px;width:100%;height:80px}
+#clock div{border-radius:48% 48% 44% 44% / 32% 32% 28% 28%;border-color:#b18b43;box-shadow:0 0 0 2px #303d55,0 4px 14px #96562538,inset 0 0 12px #eac990}
+#clock div:before,#clock div:after{border:none;background:radial-gradient(ellipse,#a7762e 35%,transparent 45%) center/5px 6px repeat-y;width:16px;line-height:18px}
+#clock div:after{line-height:48px}
+html:has(#intro){overflow:hidden}
+#intro,header{height:100dvh;min-height:0;max-height:none}
+#intro{position:fixed;inset:0;z-index:4;background:#f3d6bc;transition:opacity .85s;overflow:hidden}
+#intro video,#seal{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 57.3%}
+#seal{background:url(envelope.webp) 50% 57.3%/cover;transition:opacity .35s}
+#seal:before{content:'';position:absolute;left:50.4%;top:57.3%;width:max(min(15vw,78px),8.4dvh);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);animation:glow 1.8s infinite alternate;box-shadow:0 0 18px 5px #ffdb87}
+@keyframes glow{from{opacity:.12}to{opacity:.92}}
+#seal span,#skip{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;border:1px solid #fff9df99;background:#fff5e1e8;box-shadow:0 3px 15px #57310230;color:#643715;border-radius:40px;padding:12px 19px;font:11px Marcellus;letter-spacing:2px;text-transform:uppercase}
+#seal span{top:80%}#skip{left:18px;bottom:20px;transform:none;font-size:10px}
+#intro.playing #seal{opacity:0;pointer-events:none}
+#intro:not(.playing)~#music{visibility:hidden}
+header{background:linear-gradient(transparent,#ffeed8bb 29%,#ffeacf70 51%,transparent 65%,transparent 85%,#fbf6ed),url(palace.webp) 50% 57.3%/cover;padding-top:15dvh}
+header article{position:relative;z-index:1}
+header h1{font-size:min(12.3cqw,5.8dvh)}
+#intro:not(.leaving)~main header article{opacity:0;animation:none}
+#intro.leaving{opacity:0;pointer-events:none}
+@media(max-height:670px){header{padding-top:9dvh}header h1,header b,header b:before{margin:1.5dvh auto}header small{margin-top:5px}header .pill{padding:10px}}
+@media(max-height:470px){#seal span{top:25%}header .arrow{display:none}header h1 i{font-size:5dvh}}
+#music{right:18px}
+#skip{left:auto;right:18px;padding:9px 17px}
+#intro.playing #skip{right:76px}
+#seal span{background:radial-gradient(ellipse,#ffeacf 35%,transparent 72%);border:0;box-shadow:none;letter-spacing:3px;color:#562d14;text-shadow:0 1px 4px #ffead0;font-weight:bold;top:77%}
+#seal span:after{content:'─  ❧  ─';display:block;margin-top:5px;color:#956528}
+header{padding-top:min(13.5dvh,135px)}
+header article{max-width:490px;margin:auto}
+header:after{z-index:0}
+.arrow{z-index:2}
+.card{height:241cqw}
+.card article{font-size:4.1cqw;transform:translateY(7cqw)}
+.card h2{font-weight:500}
+.card:before{filter:saturate(.76) brightness(1.025)}
+#events{padding-bottom:172px;position:relative}
+#events .rule{margin-bottom:62px}
+.event{height:138cqw;padding-top:40cqw;width:76%;font:4.3cqw/1.5 'DM Sans';border-radius:10%;border:4px double #c39758}
+.event h3{font-size:11cqw;margin-bottom:9px}
+@media(prefers-reduced-motion:no-preference){
+ .event.show article{animation:appear .95s .42s both}
+ .event.show:after{transform-origin:top;animation:swing 2.2s ease-out both}
+ @keyframes swing{0%{transform:skewX(-10deg)}40%{transform:skewX(6deg)}75%{transform:skewX(-2deg)}}
+}
+.event p{font:italic 5.2cqw 'Cormorant Garamond'}
+.event:after{content:'';position:absolute;top:99%;left:0;width:100%;height:24%;background:url(garland.svg) center top/100% 100% no-repeat}
+.event:before{content:'';position:absolute;left:-10px;top:8%;height:84%;width:7px;border-radius:8px;background:linear-gradient(90deg,#98622d,#ffe4a1,#a46c29);box-shadow:0 0 0 1px #c29859}
+.rule{background:url(flourish.svg) no-repeat center/145px auto;color:transparent}
+.rule:before,.rule:after{visibility:hidden}
+figure{width:80%;margin-top:67px}
+.frame{border-radius:8%;padding:12px}
+.frame:before,.frame:after{content:'';left:-1%;width:102%;height:24%;top:-5%;background:url(corners.svg) center/100% 100% no-repeat;pointer-events:none}
+.frame:after{top:auto;bottom:-5%}
+#photo{aspect-ratio:.71;filter:saturate(.76) sepia(.08)}
+figcaption{margin-top:46px}
+#thumbs{margin-bottom:18px}
+footer{background:linear-gradient(#fbf6ed,#f5c9d7bf 20%,#ffe4d9ed 68%,#facaaff0 85%,#99658c9c),url(palace.webp) center bottom/cover}
+footer>h2{font:20px 'DM Sans'}
+#clock{margin:85px auto 68px}
+#clock div{background:transparent;box-shadow:none;border:0;isolation:isolate}
+#clock div:before{inset:-18px -3px -24px;transform:none;background:url(pendant.svg) center/100% 100% no-repeat;width:auto;height:auto;content:'';z-index:-1}
+#clock div:after{top:-40px;height:28px;line-height:23px}
+@media(min-width:521px){
+ section,footer{padding-inline:max(0px,calc((100% - 510px)/2));container-type:inline-size}
+ .card{height:1120px;padding:145px 0 0;background:radial-gradient(ellipse,#fae7c9,transparent 72%)}
+ .card:before{max-width:570px;margin:auto;mask-image:linear-gradient(transparent,black 12%,black 88%,transparent),linear-gradient(90deg,transparent,black 10%,black 90%,transparent);mask-composite:intersect}
+ .card article{font-size:20px;transform:translateY(32px)}
+ .card h2{font-size:43px}.card h2 i,.lotus,header h1 i{font-size:30px}.card p{margin:14px auto}
+}
+@media(min-aspect-ratio:3/4){
+ #intro{background:url(envelope-wide.webp) 50% 60%/cover}
+ #intro video,#seal{width:max(56.25dvh,31.64vw);margin:auto;mask-image:linear-gradient(90deg,transparent,#0003 6%,black 19%,black 81%,#0003 94%,transparent)}
+ #intro.playing video{transform-origin:50% 55%;transform:scale(var(--push,1))}
+ #intro.dissolve{transition:none;opacity:var(--fade,1)}
+ #intro.dissolve #skip{visibility:hidden}
+ #skip{z-index:1}
+ #seal:before{width:max(8.7dvh,4.9vw)}
+ #seal span{top:79%;background:radial-gradient(ellipse,#fff3dd 35%,transparent 73%)}
+ header{background:#fbe6ce;padding-top:9dvh}
+ header:before{content:'';position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 35%,#fff0dcd9,transparent 50%),url(palace-wide.webp) center/cover}
+ @media(prefers-reduced-motion:no-preference){
+   header:before{animation:settle 3s ease-out both}
+   #intro:not(.leaving)~main header:before{animation-play-state:paused}
+   @keyframes settle{from{transform:scale(1.065)}to{transform:scale(1)}}
+ }
+ header h1{margin:1.6dvh 0;font-size:min(5.5dvh,58px)}
+ header b{margin-bottom:2dvh}
+ header b:before{margin-bottom:1.5dvh}
+ header .pill{background:#fff6e7eb}
+ header:after{top:80%}
+}
+@media(max-height:540px) and (orientation:landscape){
+ header{padding-top:5dvh}
+ header h1{font-size:clamp(24px,8dvh,40px)}
+ header h1 i{display:inline;margin:0 .35em;font-size:.75em}
+ header b:before{display:none}
+ header .pill{padding:9px 18px;min-width:0}
+ #seal span{top:20%;font-size:10px}
+}
+@media(max-width:480px) and (orientation:portrait){
+ #seal span{top:78%;font-size:clamp(10px,2.8vw,12px);letter-spacing:2.4px}
+ header{padding-top:13dvh}
+ header h1{font-size:min(12.3vw,5.8dvh)}
+ header b{font-size:clamp(11px,3.3vw,14px)}
+ #music,#skip{bottom:max(18px,env(safe-area-inset-bottom))}
+}
+</style>
+<div id="intro">
+<video muted playsinline preload="auto" poster="envelope.webp" src="opening.mp4"></video>
+<button id="seal"><span>Tap the seal to open</span></button>
+<button id="skip">Skip</button>
+</div>
+<main inert>
+<header><article>॥ श्री गणेशाय नमः ॥
+<small>Together with our families</small>
+<h1>Anushka<i>&amp;</i>Shivam</h1>
+<b>SUNDAY, 14 FEBRUARY 2027</b><a class="pill" href="#events">Save the date</a></article>
+<a class="arrow" href="#invite" aria-label="Read invitation">⌄</a></header>
+<div class="card" id="invite"><article><i class="pink">With the blessings of the divine</i>
+<p>we request the honour of your presence<br>at the wedding celebration of</p>
+<div class="lotus">⚜</div><h2>Anushka<i>&amp;</i>Shivam</h2><div class="lotus">⚜</div>
+<p>14<sup>th</sup> February 2027<br><small class="pink">6:30 PM</small><br><i>Rambagh Palace, Jaipur</i></p>
+<a class="map pill">⌖ View on map</a></article></div>
+<section id="events"><h2>Our Events</h2><p>A celebration of love, in one ceremony</p><div class="rule">❧ ✥ ❧</div>
+<div class="event"><article><h3>Shaadi</h3><small>14 February 2027</small><br><small class="pink">6:30 PM</small><p><i>Rambagh Palace, Jaipur</i></p>We cannot wait to<br>celebrate with you<br><a class="map pill dark">⌖ View on map</a></article></div></section>
+<section><h2>Painted moments</h2><p>A few pages from the album</p><div class="rule">❧ ✥ ❧</div>
+<div><figure><button class="frame" aria-label="View photo full screen"><img id="photo" src="3.webp" alt=""></button>
+<button class="round" data-step="-1" aria-label="Previous photo">‹</button><button class="round" data-step="1" aria-label="Next photo">›</button>
+<figcaption></figcaption></figure><div id="dots"></div><div id="thumbs"></div></div></section>
+<dialog aria-label="Wedding album"><button class="round" id="close" aria-label="Close">×</button><img alt=""><button class="round" data-step="-1" aria-label="Previous photo">‹</button><button class="round" data-step="1" aria-label="Next photo">›</button><p></p></dialog>
+<section><h2>Will you come?</h2><p>A seat at our table is already yours</p><div class="rule">❧ ✥ ❧</div>
+<form><label>Your name<input name="guest" required placeholder="Full name" autocomplete="name"></label>
+<label>Phone number<input name="phone" type="tel" required placeholder="+91 …" autocomplete="tel"></label>
+Will you be there?<div class="choices"><button type="button" class="pill dark" aria-pressed="true">Joyfully yes</button><button type="button" class="pill" aria-pressed="false">Regretfully no</button></div>
+<label>Number of guests<input name="count" type="number" min="1" value="1" required></label>
+<label>A message for us<textarea name="message" placeholder="Your blessings &amp; wishes…"></textarea></label>
+<output>Demo · Replies stay on this device.</output><button class="pill dark">Send RSVP</button></form></section>
+<footer><article><h2>Counting Down to<strong>Forever</strong></h2><div id="clock"></div></article><div class="rule">❧ ✥ ❧</div>
+<p>Come early. Stay late.<br>Dance badly with us.</p><button class="pill" id="wish">Release a wish lantern</button>
+<br><br><br>With all our love<br><h2>Anushka &amp; Shivam</h2><i>&amp; Our Families</i><address>Sunday, 14 February 2027<br>Rambagh Palace, Jaipur</address>♡</footer>
+</main>
+<audio loop preload="metadata" src="tum-prem-ho.mp3"></audio><button id="music" class="round" aria-label="Play music" aria-pressed="false">♫</button>
+<script>
+const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s);
+all('.map').forEach(a=>{a.href='https://www.google.com/maps/search/?api=1&query=Rambagh+Palace+Jaipur';a.target='_blank';a.rel='noopener'})
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+ const reveal=new IntersectionObserver(entries=>{
+   for(const {target,isIntersecting} of entries){
+     if(isIntersecting){
+       target.classList.replace('wait','show')
+       reveal.unobserve(target)
+     }
+   }
+ },{rootMargin:'0px 0px -'+Math.round(innerHeight*.16)+'px 0px'})
+ all('.card article>*,section>*,footer article>*,footer>.rule,footer>p,footer>button,footer>h2,footer>address').forEach(el=>{
+   el.classList.add('wait')
+   reveal.observe(el)
+ })
+}
+function particle(parent,petal=false,wish=false){
+ const el=document.createElement('span'),size=petal?9:20+Math.random()*21
+ el.className=petal?'particle petal':'particle'
+ Object.assign(el.style,{width:size+'px',height:size*1.32+'px',left:Math.random()*94+'%',animationDelay:wish?'0s':-Math.random()*16+'s',animationDuration:(wish?6:11+Math.random()*11)+'s'})
+ if(wish){el.style.animationIterationCount=1;el.style.zIndex=1;setTimeout(()=>el.remove(),6500)}
+ parent.append(el)
+}
+for(let i=0;i<14;i++)particle($('header'),i>5)
+for(let i=0;i<8;i++)particle($('footer'),true)
+$('#wish').onclick=()=>{for(let i=0;i<6;i++)setTimeout(()=>particle($('footer'),false,true),i*250)}
+const captions=['A walk through the palace gardens','Our first dance','Henna and promises','Golden hour on the balcony']
+const modal=$('dialog')
+let current=0
+captions.forEach((caption,i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<img src="'+(3+i)+'.webp" alt="'+caption+'">'
+ b.onclick=()=>select(i);$('#thumbs').append(b)
+})
+function select(n){
+ current=(n+4)%4
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+   for(const img of all('#photo,dialog img'))img.animate([{opacity:.35,transform:'scale(.98)'},{opacity:1,transform:'scale(1)'}],{duration:550,easing:'ease-out'})
+ for(const im of all('#photo,dialog img')){im.src=(3+current)+'.webp';im.alt=captions[current]}
+ $('figcaption').textContent=$('dialog p').textContent=captions[current]
+ $('#dots').textContent=captions.map((_,i)=>i===current?'●':'·').join('')
+ all('#thumbs button').forEach((b,i)=>b.setAttribute('aria-current',i===current))
+}
+select(0)
+all('[data-step]').forEach(b=>b.onclick=()=>select(current+Number(b.dataset.step)))
+$('.frame').onclick=()=>modal.showModal()
+$('#close').onclick=()=>modal.close()
+modal.onkeydown=e=>{if(e.key==='ArrowLeft')select(current-1);if(e.key==='ArrowRight')select(current+1)}
+all('figure,dialog').forEach(el=>{
+ let start
+ el.ontouchstart=e=>start=e.touches[0].clientX
+ el.ontouchend=e=>{const dx=start-e.changedTouches[0].clientX;if(Math.abs(dx)>45)select(current+Math.sign(dx))}
+})
+const form=$('form')
+all('.choices button').forEach((b,i)=>b.onclick=()=>{
+ all('.choices button').forEach(el=>{el.classList.toggle('dark',el===b);el.setAttribute('aria-pressed',el===b)})
+ form.elements.count.disabled=!!i;form.elements.count.parentElement.hidden=!!i
+})
+form.onsubmit=e=>{
+ e.preventDefault()
+ const reply=Object.fromEntries(new FormData(form))
+ reply.attending=!form.elements.count.disabled
+ try{localStorage.setItem('palace-demo-rsvp',JSON.stringify(reply));$('output').value='Thank you! Demo reply saved on this device only.'}
+ catch{$('output').value='Local storage unavailable. Reply not saved.'}
+}
+function tick(){
+ const t=Math.max(0,Math.floor((Date.parse('2027-02-14T18:30:00+05:30')-Date.now())/1000))
+ all('#clock span').forEach((s,i)=>s.textContent=String([Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60][i]).padStart(2,'0'))
+}
+$('#clock').innerHTML='<svg viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true"><defs><g id="strand" fill="none" stroke="#b88636"><path d="M0 12 Q100 66 200 12" stroke-width="3" stroke-dasharray="1 4" stroke-linecap="round"/><path d="M0 15 Q100 75 200 15"/><path d="M50 37v17m100-17v17M100 45v15"/><path fill="#c68e42" d="M50 51l3 5-3 6-3-6z M150 51l3 5-3 6-3-6z M100 58l4 6-4 7-4-7z"/><circle cx="5" cy="14" r="5" fill="#9c6425"/></g></defs><use href="#strand"/><use href="#strand" x="195"/></svg>'+['Days','Hours','Minutes','Seconds'].map(label=>'<div><span></span><small>'+label+'</small></div>').join('')
+tick();setInterval(tick,1000)
+const audio=$('audio'),music=$('#music')
+const intro=$('#intro'),film=$('video')
+history.scrollRestoration='manual'
+window.scrollTo({top:0,behavior:'instant'})
+function startMusic(){
+ audio.volume=.4
+ audio.play().catch(()=>music.setAttribute('aria-label','Retry music'))
+}
+audio.onplaying=audio.onpause=()=>{
+ music.setAttribute('aria-pressed',!audio.paused);music.setAttribute('aria-label',audio.paused?'Play music':'Pause music')
+}
+music.onclick=()=>audio.paused?startMusic():audio.pause()
+function revealPalace(){
+ if(intro.classList.contains('leaving'))return
+ film.pause()
+ intro.classList.add('leaving')
+ intro.inert=true
+ $('main').inert=false
+ setTimeout(()=>intro.remove(),900)
+}
+film.onended=revealPalace
+// The portrait film cuts from airborne petals to a different skyline at 6.5s.
+// Follow playback time so buffering cannot flash the second skyline.
+const wide=matchMedia('(min-aspect-ratio:3/4)')
+const reduced=matchMedia('(prefers-reduced-motion:reduce)')
+function followOpening(){
+ if(intro.classList.contains('leaving'))return
+ if(wide.matches){
+   const t=film.currentTime
+   const push=Math.max(0,Math.min(1,(t-3.8)/2.55))
+   const fade=Math.max(0,Math.min(1,(t-5.76)/.64))
+   film.style.setProperty('--push',reduced.matches?1:1+push**3*1.35)
+   intro.classList.toggle('dissolve',fade>0)
+   intro.style.setProperty('--fade',1-fade*fade*(3-2*fade))
+   if(t>=6.4)return revealPalace()
+ }
+ requestAnimationFrame(followOpening)
+}
+$('#skip').onclick=()=>{if(!$('#seal').disabled)startMusic();revealPalace()}
+$('#seal').onclick=()=>{
+ $('#seal').disabled=true
+ startMusic()
+ film.addEventListener('playing',()=>{
+   intro.classList.add('playing')
+   $('#skip').focus({preventScroll:true})
+   followOpening()
+ },{once:true})
+ film.onerror=revealPalace
+ film.play().catch(revealPalace)
+}
+</script></html>
+

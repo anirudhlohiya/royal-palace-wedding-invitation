@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" preserveAspectRatio="none">
+<defs><linearGradient id="gold"><stop stop-color="#94541e"/><stop offset=".48" stop-color="#ffdf89"/><stop offset="1" stop-color="#9e5f21"/></linearGradient>
+<g id="drop" stroke="#a26b28" fill="url(#gold)"><path d="M0 0v20" stroke-dasharray="2 1"/><circle cy="7" r="3"/><path d="M0 14Q-12 26 0 31Q12 26 0 14"/><circle cy="35" r="4" fill="#fff7de"/><path d="M0 40l3 6-3 6-3-6Z"/></g>
+<g id="loop" fill="none" stroke="#c98e39"><path d="M0 0q25 44 50 0" stroke-width="2.5" stroke-dasharray="2 2"/><path d="M0 0q25 39 50 0"/></g></defs>
+<use href="#loop"/><use href="#loop" x="50"/><use href="#loop" x="100"/><use href="#loop" x="150"/><use href="#loop" x="200"/><use href="#loop" x="250"/>
+<use href="#drop" x="25" y="20"/><use href="#drop" x="75" y="20"/><use href="#drop" x="125" y="20"/><use href="#drop" x="175" y="20"/><use href="#drop" x="225" y="20"/><use href="#drop" x="275" y="20"/>
+<path d="M50 0V32M100 0V45M150 0V62M200 0V45M250 0V32" stroke="#c18d35" stroke-width="3" stroke-dasharray="2 2"/>
+<use href="#drop" x="50" y="32"/><use href="#drop" x="100" y="45"/><use href="#drop" x="150" y="62"/><use href="#drop" x="200" y="45"/><use href="#drop" x="250" y="32"/>
+</svg>

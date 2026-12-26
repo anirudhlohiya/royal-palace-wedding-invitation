@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 32">
+<defs><g id="sprig" fill="#c79b4a">
+<path d="M73 16Q58 27 31 15T5 17Q8 24 12 17M45 20Q29 25 24 17M62 20Q49 16 54 10Q60 6 60 13" fill="none" stroke="#bd9040" stroke-width="1.4"/>
+<path d="M35 17Q29 8 19 10Q22 16 35 17M46 20Q40 9 35 9Q35 18 46 20M58 20Q51 29 41 26Q51 19 58 20M69 17Q61 13 65 6Q71 11 69 17"/>
+<circle cx="16" cy="21" r="2"/><circle cx="57" cy="12" r="2"/></g></defs>
+<use href="#sprig"/><use href="#sprig" transform="translate(160) scale(-1 1)"/>
+<path d="M80 3L91 16 80 29 69 16Z" fill="#e4bc71"/><path d="M80 6Q69 17 80 23Q91 17 80 6" fill="#c77b64"/><circle cx="80" cy="16" r="3" fill="#ffefd0"/>
+</svg>
